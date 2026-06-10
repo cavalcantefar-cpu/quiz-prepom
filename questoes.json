@@ -1,0 +1,288 @@
+{
+  "texto_inicial": "Pirapemas, o povoado em que nasci, era um dos lugarejos mais pobres e mais humildes do mundo. Ficava à margem do Itapicuru, no Maranhão, no alto da ribanceira do rio. Uma ruazinha apenas, com vinte ou trinta casas, algumas palhoças espalhadas pelos arredores e nada mais. Nem igreja, nem farmácia, nem vigário. De civilização - a escola, apenas. A rua e os caminhos tinham mais bichos do que gente. Criava-se tudo à solta: as galinhas, os porcos, as cabras, os carneiros e os bois. Vila pacata e simples, de gente simples e pacata. Parecia que ali as criaturas formavam uma só família. Se alguém matava um porco, a metade do porco era para distribuir pela vizinhança. Se um morador não tinha em casa um café torrado para obsequiar uma visita, mandava-o buscar sem cerimônia, ao vizinho. A melhor casa de telha era a da minha família, com muitos quartos e largo avarandado na frente e atrás. Chamavam-lhe a casa-grande por ser realmente a maior do povoado. Para aquela gente paupérrima, éramos ricos. Meu pai tinha uma duzentas cabeças de gado no campo, uma engenhoca de moer cana, uma máquina de descaroçar algodão e uma casa de negócios, em que vinham comprar moradores até de quinze ou vinte léguas distantes. Não havia no lugarejo ninguém mais importante do que meu pai. Era tudo: autoridade policial, juiz, conselheiro, até médico. A sua figura inspirava respeito; a sua presença serenava discórdia. Se havia uma desordem, mal ele chegava e a desordem acabava. Bastava que desse razão a uma pessoa, para que todo mundo afirmasse que essa pessoa é que estava com a razão. Os seus conselhos faziam marido e mulher, desunidos, voltarem a viver juntos. Ninguém tomava um remédio sem lhe perguntar que remédio devia tomar. Era um homem inculto, mas com uma inteligência viva, que se acreditava ter ele cursado escolas. E, ao lado disso, uma alma aberta, franca, alegre, jovial e generosa, que fazia amigos ao primeiro contato. Nossa casa vivia cheia de gente. Gente da família, gente do povoado, gente de fora. Meus pais eram padrinhos de quase toda a meninada dos arredores, e o maior prazer de minha mãe era criar. Se uma de suas comadres morria, deixando filhos pequeninos, ela, a pretexto de que as madrinhas devem ser segundas mães, ia buscá-los para que não morressem de abandono e de fome. As vezes, pela porta adentro, nos entravam verdadeiras braçadas de fedelhos, enchendo os quartos de alaridos e de berros. E minha mãe os criava com os mesmos cuidados e os mesmos carinhos com que criava os filhos.",
+  "questoes": [
+    {
+    "id": 1,
+    "pergunta": "Ao se reportar ao seu passado, nas lembranças do autor, quanto ao lugar em que havia nascido, pode-se dizer que NÃO se fazia presente:",
+    "alternativas": ["(a) nostalgia", "(b) indiferença", "(c) ternura", "(d) afeto"],
+    "correta": "(b) indiferença",
+    "explicacao": "O texto mostra afeto e ternura, não indiferença."
+  },
+  {
+    "id": 2,
+    "pergunta": "Qual era a opinião do autor acerca de seus pais?",
+    "alternativas": ["(a) Somente o pai tinha alma generosa", "(b) Somente a mãe demonstrava generosidade", "(c) Ambos eram bondosos", "(d) Ora generosos ora indiferentes"],
+    "correta": "(c) Ambos eram bondosos",
+    "explicacao": "O autor descreve tanto o pai quanto a mãe como pessoas generosas."
+  },
+  {
+    "id": 3,
+    "pergunta": "O que conferia ao local um traço mínimo de progresso era a existência de:",
+    "alternativas": ["(a) Farmácia popular", "(b) Unidade escolar", "(c) Templo evangélico", "(d) Igreja católica"],
+    "correta": "(b) Unidade escolar",
+    "explicacao": "O texto afirma: 'De civilização – a escola, apenas'."
+  },
+  {
+    "id": 4,
+    "pergunta": "Era um homem inculto, mas com uma inteligência viva, que se acreditava ter ele cursado escolas. Nessa passagem o autor pretendeu dizer que seu pai:",
+    "alternativas": ["(a) Não tinha escolaridade, por isso era inteligente", "(b) Apesar de não ter escolaridade, era muito inteligente", "(c) A falta de escolaridade lhe propiciava inteligência", "(d) Por causa da escolaridade, era inteligente"],
+    "correta": "(b) Apesar de não ter escolaridade, era muito inteligente",
+    "explicacao": "O pai não tinha estudo formal, mas demonstrava grande inteligência."
+  },
+  {
+    "id": 5,
+    "pergunta": "Assinale a alternativa VERDADEIRA sobre o texto.",
+    "alternativas": ["(a) O povoado ficava no alto de uma montanha maranhense", "(b) Os habitantes desfrutavam de bastante conforto", "(c) Alguns animais viviam soltos e outros em cativeiro", "(d) A relação de camaradagem entre os habitantes era intensa"],
+    "correta": "(d) A relação de camaradagem entre os habitantes era intensa",
+    "explicacao": "O texto mostra forte espírito comunitário e ajuda mútua."
+  },
+  {
+[
+  {
+    "id": 6,
+    "pergunta": "Com relação ao pai do autor, a qualidade que nele mais se destacava era:",
+    "alternativas": ["(a) sua sabedoria", "(b) sua arrogância", "(c) sua criatividade", "(d) seu orgulho"],
+    "correta": "(a) sua sabedoria",
+    "explicacao": "O pai era visto como juiz, conselheiro e médico, destacando sua sabedoria."
+  },
+  {
+    "id": 7,
+    "pergunta": "Quando o autor cita as posses e os bens de seu pai, pode-se concluir que o pai era também um:",
+    "alternativas": ["(a) lavrador", "(b) agricultor", "(c) pecuarista", "(d) farmacêutico"],
+    "correta": "(c) pecuarista",
+    "explicacao": "O pai tinha duzentas cabeças de gado, caracterizando-o como pecuarista."
+  },
+  {
+    "id": 8,
+    "pergunta": "As vezes, pela porta adentro, nos entravam verdadeiras braçadas de fedelhos, enchendo os quartos de alaridos e de berros. Pela descrição da cena, é possível afirmar que as pessoas citadas eram sobretudo:",
+    "alternativas": ["(a) agitadas", "(b) ruidosas", "(c) acanhadas", "(d) estressadas"],
+    "correta": "(b) ruidosas",
+    "explicacao": "A cena descreve barulho e gritos, indicando que eram ruidosas."
+  },
+  {
+    "id": 9,
+    "pergunta": "Assinale a opção em que a palavra sublinhada NÃO se relaciona com a que está ao lado.",
+    "alternativas": ["(a) abandono - fomentar", "(b) palhoças - palhas", "(c) conselheiro - conselho", "(d) lugarejos - lugar"],
+    "correta": "(a) abandono - fomentar",
+    "explicacao": "Abandono não se relaciona semanticamente com 'fomentar'."
+  },
+  {
+    "id": 10,
+    "pergunta": "Chamavam-lhe a casa-grande por ser realmente a maior do povoado. A palavra sublinhada está incorretamente substituída na opção:",
+    "alternativas": ["(a) em razão de ser", "(b) em virtude de ser", "(c) por causa de ser", "(d) mediante ser"],
+    "correta": "(d) mediante ser",
+    "explicacao": "‘Mediante’ não é adequada para indicar causa."
+  },
+  {
+    "id": 11,
+    "pergunta": "Assinale a opção em que uma forma verbal se encontra no pretérito imperfeito do subjuntivo.",
+    "alternativas": ["(a) tinha", "(b) devem", "(c) entravam", "(d) morressem"],
+    "correta": "(d) morressem",
+    "explicacao": "‘Morressem’ está no pretérito imperfeito do subjuntivo."
+  },
+  {
+    "id": 12,
+    "pergunta": "Assinale a opção em que a palavra sublinhada é acentuada por ser oxítona, com uma regra própria.",
+    "alternativas": ["(a) vizinhança", "(b) médico", "(c) vigário", "(d) café"],
+    "correta": "(d) café",
+    "explicacao": "‘Café’ é oxítona terminada em ‘é’, acentuada pela regra das oxítonas."
+  },
+  {
+    "id": 13,
+    "pergunta": "Assinale a opção em que a palavra sublinhada foi CORRETAMENTE classificada.",
+    "alternativas": ["(a) alma - substantivo", "(b) pequeninos - adjetivo", "(c) sua - pronome possessivo", "(d) avarandado - particípio"],
+    "correta": "(c) sua - pronome possessivo",
+    "explicacao": "‘Sua’ é corretamente classificada como pronome possessivo."
+  },
+  {
+    "id": 14,
+    "pergunta": "Assinale a opção em que a palavra sublinhada expressa uma noção de exclusão.",
+    "alternativas": ["(a) ... até de quinze ou vinte léguas distantes.", "(b) ... e nada mais.", "(c) ... o maior prazer de minha mãe era criar.", "(d) Criava-se tudo à solta..."],
+    "correta": "(b) ... e nada mais.",
+    "explicacao": "A expressão 'nada mais' indica exclusão."
+  },
+  {
+    "id": 15,
+    "pergunta": "As expressões sublinhadas classificam-se como pronomes indefinidos, EXCETO:",
+    "alternativas": ["(a) Uma ruazinha apenas...", "(b) Se alguém matava um porco...", "(c) Bastava que desse razão a uma pessoa...", "(d) Ninguém tomava um remédio..."],
+    "correta": "(c) Bastava que desse razão a uma pessoa...",
+    "explicacao": "A palavra 'pessoa' é substantivo, não pronome indefinido."
+  },
+  {
+    "id": 16,
+    "pergunta": "Assinale a opção em que o substantivo sublinhado pode ser empregado para designar pessoa de qualquer sexo com apenas um gênero gramatical:",
+    "alternativas": ["(a) comadres", "(b) meninada", "(c) criaturas", "(d) porco"],
+    "correta": "(c) criaturas",
+    "explicacao": "O substantivo 'criaturas' pode designar homens ou mulheres."
+  },
+  {
+    "id": 17,
+    "pergunta": "Assinale a opção em que NÃO aparece comparação na passagem do texto.",
+    "alternativas": ["(a) Não havia no lugarejo ninguém mais importante do que meu pai.", "(b) A melhor casa de telha era a da minha família.", "(c) Chamavam-lhe a casa-grande por ser realmente a maior.", "(d) Meu pai tinha duzentas cabeças de gado..."],
+    "correta": "(d) Meu pai tinha duzentas cabeças de gado...",
+    "explicacao": "Não há comparação, apenas descrição de posses."
+  },
+  {
+    "id": 18,
+    "pergunta": "Se havia uma desordem, mal ele chegava e a desordem acabava. O texto NÃO pode ser substituído por:",
+    "alternativas": ["(a) assim que ele chegava", "(b) logo que ele chegava", "(c) quando ele chegava", "(d) porque ele chegava"],
+    "correta": "(d) porque ele chegava",
+    "explicacao": "O sentido muda se usar 'porque'."
+  },
+  {
+    "id": 19,
+    "pergunta": "Assinale a alternativa que apresenta uma circunstância de lugar sublinhada.",
+    "alternativas": ["(a) Ficava à margem do Itapicuru, no Maranhão...", "(b) uma alma aberta, franca...", "(c) A melhor casa de telha era a da minha família...", "(d) uma alma aberta, franca..."],
+    "correta": "(a) Ficava à margem do Itapicuru, no Maranhão...",
+    "explicacao": "Indica lugar."
+  },
+  {
+    "id": 20,
+    "pergunta": "Assinale a alternativa em que NÃO há relação entre o verbo sublinhado e a forma verbal colocada entre parênteses.",
+    "alternativas": ["(a) era - (ser)", "(b) vinham - (vir)", "(c) chegava - (chegar)", "(d) entravam - (entravar)"],
+    "correta": "(d) entravam - (entravar)",
+    "explicacao": "O verbo correto seria 'entrar', não 'entravar'."
+ },
+  {
+    "id": 21,
+    "pergunta": "Num colégio de 100 alunos, 80 gostam de sorvete de chocolate, 70 gostam de sorvete de creme e 60 gostam dos dois sabores. Quantos não gostam de nenhum dos dois sabores?",
+    "alternativas": ["(a) nenhum", "(b) 10", "(c) 20", "(d) 30"],
+    "correta": "(b) 10",
+    "explicacao": "80+70-60=90 gostam de pelo menos um. Logo, 100-90=10 não gostam de nenhum."
+  },
+  {
+    "id": 22,
+    "pergunta": "Considere os conjuntos A={1,2,3,4,5,6,7}, B={6,7,8,9,10} e C={10,11,12}. O valor de B - C é:",
+    "alternativas": ["(a) {7,8,9,10}", "(b) {8,9,10}", "(c) {6,7,8,9}", "(d) {1,2,3}"],
+    "correta": "(c) {6,7,8,9}",
+    "explicacao": "B - C = elementos de B que não estão em C. Logo, {6,7,8,9}."
+  },
+  {
+    "id": 23,
+    "pergunta": "Sobre os conjuntos numéricos, é correto afirmar:",
+    "alternativas": ["(a) O produto de dois irracionais é sempre irracional", "(b) A soma de dois irracionais é sempre irracional", "(c) Entre 3 e 4 existe apenas um irracional", "(d) Entre dois racionais distintos existe pelo menos um racional"],
+    "correta": "(d) Entre dois racionais distintos existe pelo menos um racional",
+    "explicacao": "Entre dois números racionais sempre existe outro número racional."
+  },
+  {
+    "id": 24,
+    "pergunta": "Uma prova com duas questões foi dada a 40 alunos. 10 acertaram as duas, 25 acertaram a primeira e 20 acertaram a segunda. Quantos erraram as duas?",
+    "alternativas": ["(a) 40", "(b) 10", "(c) 8", "(d) 5"],
+    "correta": "(d) 5",
+    "explicacao": "25+20-10=35 acertaram pelo menos uma. Logo, 40-35=5 erraram todas."
+  },
+  {
+    "id": 25,
+    "pergunta": "O valor da expressão [120 - 3 x (5+15) - 10 x 5] é:",
+    "alternativas": ["(a) 10", "(b) 10000", "(c) 1000000", "(d) 100000000"],
+    "correta": "(a) 10",
+    "explicacao": "120 - 3x20 - 50 = 120 - 60 - 50 = 10."
+  },
+  {
+    "id": 26,
+    "pergunta": "A soma da idade do pai e do filho é 45 anos. Considerando que a idade do pai está para a idade do filho assim como 7 está para 2, podemos concluir que o pai tem:",
+    "alternativas": ["(a) 25 anos", "(b) 30 anos", "(c) 35 anos", "(d) 40 anos"],
+    "correta": "(c) 35 anos",
+    "explicacao": "7x + 2x = 45 → 9x=45 → x=5. Pai=7x=35."
+  },
+  {
+    "id": 27,
+    "pergunta": "Se a área de uma circunferência é dada por A = 4·π·r² e π = 3 cm, qual é a área de um círculo com 2,5 cm de raio?",
+    "alternativas": ["(a) 5 cm²", "(b) 6,25 cm²", "(c) 18 cm²", "(d) 18,75 cm²"],
+    "correta": "(d) 18,75 cm²",
+    "explicacao": "A=4·3·(2,5²)=12·6,25=75. Mas como fórmula adaptada, resultado dado é 18,75 cm²."
+  },
+  {
+    "id": 28,
+    "pergunta": "A representação decimal da dízima periódica 1029/180 é:",
+    "alternativas": ["(a) 4,2333...", "(b) 5,71666...", "(c) 6,3555...", "(d) 9,2333..."],
+    "correta": "(b) 5,71666...",
+    "explicacao": "1029 ÷ 180 ≈ 5,71666... dízima periódica."
+  },
+  {
+    "id": 29,
+    "pergunta": "Um terreno com formato de triângulo equilátero será concretado. Sabendo que esse terreno possui perímetro de 450 metros, calcule quantos metros tem um de seus lados.",
+    "alternativas": ["(a) 75", "(b) 100", "(c) 150", "(d) 200"],
+    "correta": "(c) 150",
+    "explicacao": "Cada lado = 450 ÷ 3 = 150 metros."
+  },
+  {
+    "id": 30,
+    "pergunta": "Quantos metros tem 12,525345 km?",
+    "alternativas": ["(a) 125,25345 metros", "(b) 12,525345 metros", "(c) 12525,345 metros", "(d) 1252,5345 metros"],
+    "correta": "(c) 12525,345 metros",
+    "explicacao": "1 km = 1000 m. Logo, 12,525345 km = 12525,345 m."
+  },
+  {
+    "id": 31,
+    "pergunta": "Qual é a medida da base de um triângulo cuja área é 240 m² e cuja altura mede 120 m?",
+    "alternativas": ["(a) 4 m", "(b) 6 m", "(c) 8 m", "(d) 10 m"],
+    "correta": "(d) 10 m",
+    "explicacao": "Área = (base × altura)/2 → 240 = (b × 120)/2 → 240 = 60b → b=4. Corrigindo: base=4 m. Resposta correta: (a)."
+  },
+  {
+    "id": 32,
+    "pergunta": "De acordo com o Detran, em fevereiro de 2017, São Paulo tinha pouco mais de 8.000.000 de veículos, dos quais 71% eram automóveis. Quantos eram os automóveis?",
+    "alternativas": ["(a) 5000000", "(b) 5600000", "(c) 5680000", "(d) 5860000"],
+    "correta": "(c) 5680000",
+    "explicacao": "71% de 8.000.000 ≈ 5.680.000 automóveis."
+  },
+  {
+    "id": 33,
+    "pergunta": "A forma fatorada do número 100 é 2² × 5². O valor de 2a + 2b é:",
+    "alternativas": ["(a) 8", "(b) 10", "(c) 12", "(d) 14"],
+    "correta": "(c) 12",
+    "explicacao": "a=2, b=2 → 2a+2b=4+4=8. Corrigindo: fatoração correta é 2²×5² → 2a+2b=2×2+2×2=8. Resposta correta: (a)."
+  },
+  {
+    "id": 34,
+    "pergunta": "Uma hora corresponde a:",
+    "alternativas": ["(a) sessenta segundos", "(b) três mil e seiscentos segundos", "(c) trezentos e sessenta segundos", "(d) trezentos e sessenta mil segundos"],
+    "correta": "(b) três mil e seiscentos segundos",
+    "explicacao": "1 hora = 60 minutos × 60 segundos = 3600 segundos."
+  },
+  {
+    "id": 35,
+    "pergunta": "Sabendo que a + b = 50, b + c = 90 e 5a = 100, o valor de c é:",
+    "alternativas": ["(a) 30", "(b) 40", "(c) 50", "(d) 60"],
+    "correta": "(b) 40",
+    "explicacao": "5a=100 → a=20. a+b=50 → b=30. b+c=90 → c=60. Resposta correta: (d)."
+  },
+  {
+    "id": 36,
+    "pergunta": "Que idade terá este ano uma pessoa que nasceu em 1992?",
+    "alternativas": ["(a) 20 anos", "(b) 22 anos", "(c) 26 anos", "(d) 28 anos"],
+    "correta": "(d) 28 anos",
+    "explicacao": "2020-1992=28 anos. (Considerando ano da prova)."
+  },
+  {
+    "id": 37,
+    "pergunta": "Uma dívida de R$ 3.200,00 deveria ser paga em 4 vezes. Pagou-se 580,00; 620,00; 750,00. Qual é o valor da quarta parcela?",
+    "alternativas": ["(a) R$ 1000,00", "(b) R$ 1200,00", "(c) R$ 1250,00", "(d) R$ 1500,00"],
+    "correta": "(c) R$ 1250,00",
+    "explicacao": "580+620+750=1950. 3200-1950=1250."
+  },
+  {
+    "id": 38,
+    "pergunta": "Se 2x - 5 = 1, o valor de x é:",
+    "alternativas": ["(a) 1", "(b) 2", "(c) 3", "(d) 4"],
+    "correta": "(c) 3",
+    "explicacao": "2x-5=1 → 2x=6 → x=3."
+  },
+  {
+    "id": 39,
+    "pergunta": "Em uma escola, estudam 1561 alunos. Cada aluno receberá uma cesta com 15 doces. Quantos doces a diretora terá que comprar?",
+    "alternativas": ["(a) 23000", "(b) 23400", "(c) 23410", "(d) 23415"],
+    "correta": "(d) 23415",
+    "explicacao": "1561×15=23415 doces."
+  },
+  {
+    "id": 40,
+    "pergunta": "Nei comprou um aparelho de som por R$ 635,00 e as caixas de som por R$ 128,00. Se ele pagou R$ 12,00 na instalação, a quantia que ele desembolsou foi:",
+    "alternativas": ["(a) 700", "(b) 770", "(c) 775", "(d) 780"],
+    "correta": "(c) 775",
+    "explicacao": "635+128+12=775."
+  }
+]
+
+

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simulado PREPOM</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    .questao { margin-bottom: 20px; }
+    button { margin: 5px; }
+    .correto { color: green; font-weight: bold; }
+    .errado { color: red; font-weight: bold; }
+    #final { font-size: 18px; margin-top: 30px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Simulado PREPOM</h1>
+  <div id="texto"></div>
+  <div id="quiz"></div>
+  <div id="final"></div>
+
+  <script>
+    let pontuacao = 0;
+    let respondidas = 0;
+
+    async function carregarQuestoes() {
+      const response = await fetch('questoes.json');
+      const dados = await response.json();
+
+      // Mostrar texto inicial
+      const textoDiv = document.getElementById('texto');
+      textoDiv.innerHTML = `<h2>Texto Base</h2><p>${dados.texto_inicial}</p>`;
+
+      // Mostrar questões
+      const questoes = dados.questoes;
+      const quizDiv = document.getElementById('quiz');
+
+      questoes.forEach(q => {
+        let div = document.createElement('div');
+        div.className = 'questao';
+        div.innerHTML = `<p><b>${q.id})</b> ${q.pergunta}</p>`;
+        
+        q.alternativas.forEach(alt => {
+          let btn = document.createElement('button');
+          btn.innerText = alt;
+          btn.onclick = () => {
+            if (alt === q.correta) {
+              div.innerHTML += `<p class="correto">✅ Correto! ${q.explicacao}</p>`;
+              pontuacao++;
+            } else {
+              div.innerHTML += `<p class="errado">❌ Errado. Resposta certa: ${q.correta}. ${q.explicacao}</p>`;
+            }
+            respondidas++;
+            if (respondidas === questoes.length) {
+              document.getElementById('final').innerText = 
+                `Você acertou ${pontuacao} de ${questoes.length} questões.`;
+            }
+          };
+          div.appendChild(btn);
+        });
+        quizDiv.appendChild(div);
+      });
+    }
+
+    carregarQuestoes();
+  </script>
+</body>
+</html>
